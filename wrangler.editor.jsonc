@@ -1,0 +1,10 @@
+// The site editor only. Named so Cloudflare Pages ignores it: the public site stays a static Pages project.
+{
+  "name": "editor",
+  "account_id": "674a7117aef4d9a918a32a6308a869e3",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "main": "@astrojs/cloudflare/entrypoints/server",
+  "assets": { "directory": "./dist/client", "binding": "ASSETS" }
+}
