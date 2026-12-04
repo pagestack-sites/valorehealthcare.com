@@ -1,0 +1,73 @@
+/*
+  Valore's own refinements, on top of the starter's base and block styles. Colours come from the
+  theme (public/themes/valore.css); this file only adjusts scale, spacing and a few details.
+*/
+
+/* A calmer type scale: a consultancy, not a magazine. */
+:root {
+  --step-3: clamp(1.6rem, 1.3rem + 1.2vw, 2.1rem);
+  --step-4: clamp(1.85rem, 1.45rem + 1.7vw, 2.6rem);
+  --step-5: clamp(2.2rem, 1.7rem + 2.4vw, 3.2rem);
+  --space-section: clamp(3.5rem, 7vw, 6rem);
+}
+.sec-head h2, .rich h2, .flow > h2 { letter-spacing: 0; }
+.eyebrow { color: var(--color-accent); }
+
+/* Header: the current page gets a quiet underline. */
+.nav a { font-weight: 600; font-size: 0.9rem; letter-spacing: 0.02em; }
+.nav a[aria-current="page"] { color: var(--color-accent); box-shadow: inset 0 -2px 0 var(--color-accent); padding-bottom: 0.2rem; }
+.header__inner { min-height: 5.25rem; }
+
+/* Page titles: the teal band, with a soft gradient like the old banner. */
+.page-header.bg--accent {
+  background: linear-gradient(120deg, var(--color-accent), color-mix(in srgb, var(--color-accent) 78%, #2a9bb0));
+}
+.page-header h1 { font-size: var(--step-4); letter-spacing: 0.01em; }
+
+/* Expert witness intro: the teal list beside the text, as on the old site. */
+#overview .flow { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: clamp(1.75rem, 5vw, 4rem); align-items: start; }
+#overview .lede {
+  background: var(--color-accent); color: var(--color-accent-ink); border-radius: var(--radius);
+  padding: 1.6rem 1.75rem; font-size: var(--step-0); font-weight: 600; box-shadow: 0 10px 30px -18px rgb(0 0 0 / 0.5);
+}
+#overview .lede ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.55rem; }
+#overview .lede li::marker { color: color-mix(in srgb, var(--color-accent-ink) 70%, transparent); }
+#overview .flow > .rich:not(.lede) { font-size: var(--step-1); line-height: 1.6; }
+@media (max-width: 760px) { #overview .flow { grid-template-columns: 1fr; } }
+
+/* Pictures: soft corners and a light shadow. */
+.image-text__media, .profile__photo { border-radius: var(--radius); overflow: hidden; box-shadow: 0 18px 40px -26px rgb(0 0 0 / 0.55); }
+.image-text .rich ul, .flow .rich ul { padding-left: 1.2rem; }
+.image-text .rich li + li, .flow .rich li + li { margin-top: 0.3rem; }
+
+/* The case list: label-style totals, striped rows, a sticky header row. */
+.cases__total { padding: 1.5rem 1rem; background: var(--color-bg); border: 1px solid var(--color-line); border-radius: var(--radius); }
+.cases__total dt { font-size: var(--step--1); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); }
+.cases__total .display { font-size: var(--step-5); font-weight: 700; }
+.cases__lines { line-height: 1.6; }
+.cases__scroll { background: var(--color-bg); border: 1px solid var(--color-line); border-radius: var(--radius); }
+.cases__table thead th { font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.cases__table tbody tr:nth-child(even) { background: var(--color-surface); }
+.cases__table tbody tr:hover { background: color-mix(in srgb, var(--color-accent) 6%, var(--color-bg)); }
+.cases__table td:first-child { font-weight: 600; color: var(--color-accent); }
+.cases__table tbody td:nth-child(3) { color: var(--color-muted); }
+.cases__case strong { color: var(--color-ink); }
+.cases__tools { justify-content: space-between; }
+
+/* Our team: the expandable sections use the full width. */
+.faq--stacked .faq__list { max-width: none; }
+.faq__item summary { font-size: var(--step-0); }
+.faq__item .rich { max-width: 80ch; }
+.faq__item .rich p strong { color: var(--color-ink); }
+.profile__name { font-size: var(--step-3); }
+
+/* Closing banner. */
+.cta h2 { font-size: var(--step-3); letter-spacing: 0.04em; }
+.cta:is(.bg--default, .bg--muted) h2 { color: var(--color-accent); }
+.cta .rich, .cta p { font-size: var(--step-1); }
+
+/* Footer: a little more air around the logo. */
+.footer .brand__logo { height: 3rem; }
+
+/* Industry cards: titles sized to sit on the picture without crowding it. */
+.cards--overlay .card__body h3 { font-size: var(--step-1); letter-spacing: 0.02em; }
