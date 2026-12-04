@@ -1,0 +1,164 @@
+{
+  "title": "Our Team",
+  "description": "Valore is lead by its founder and principal consultant, David Kvancz MS, RPh, FASHP, Healthcare Consultant.",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s-49",
+      "type": "page-header",
+      "settings": {
+        "title": "Our Team",
+        "eyebrow": "",
+        "intro": "",
+        "align": "center",
+        "background": "accent",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s-50",
+      "type": "profile",
+      "settings": {
+        "title": "DAVID A. KVANCZ MS, RPh, FASHP",
+        "eyebrow": "Healthcare Consultant",
+        "text": "<p>30+ years of experience as a health system pharmacy leader and senior executive for Kaiser Permanente, Cleveland Clinic, and other organizations. Led and influenced small to large teams up to 13,000 staff, managed budgets to $6B, and operations, clinical, quality, safety, government affairs, compliance, and supply programs. David serves as the Founder and Principal Consultant of Valore Healthcare Consulting.</p><p>Developed and implemented contemporary pharmacy facility designs, workflow systems, and leading-edge technologies including $840M outpatient pharmacy system implementation at Kaiser Permanente as well as automated medication use systems and pharmacy facilities for Cleveland Clinic that were recognized as best-in-class.</p><p>Designed, justified, and deployed advanced practice models for inpatient/outpatient staff pharmacists, clinical pharmacy specialists, and pharmacy technicians, which were supported by enhanced drug information, drug utilization, quality and safety programs, as well as workload and outcome-measurement systems.</p><p>Created the foundation for a national pharmacy program at Kaiser Permanente and led turnaround efforts for Cleveland Clinic, University of Texas Medical Branch, and Tucson Medical Center.</p><p>History of building strong, loyal executive teams and cultivating trusting relationships with internal and external stakeholders to boost productivity, increase profitability, and accelerate the organizational vision and goals.</p>",
+        "image": {
+          "src": "/images/valore/david-kvancz.png",
+          "alt": "David A. Kvancz"
+        },
+        "details": [],
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s-51",
+      "type": "faq",
+      "settings": {
+        "title": "Career highlights and credentials",
+        "eyebrow": "Expertise at the helm",
+        "intro": "",
+        "layout": "stacked",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q-40",
+          "type": "faq-item",
+          "settings": {
+            "question": "Career highlights",
+            "answer": "<p><strong>VALORE HEALTHCARE CONSULTING, </strong>President</p><p><strong>VISANTE INC</strong> – Minneapolis, MN<br><strong>Senior Consultant</strong> ▪ 2022 to present</p><p>Focus is on continuing to assist key clients through Visante's consulting services and expertise in the pharmacy operations technology, pharmaceutical manufacturer and HHS / IDN marketplaces as described below.</p><p><strong>Senior Vice President, Strategic Client Relationships</strong> ▪ 2016 to 2022</p><p>Visante Inc. is a healthcare consulting company focused on medication use optimization in the US market place. Primary practice areas include Hospitals and Health Systems, Managed Care, and Pharmaceutical and Pharmacy Technology companies. In addition, consulting services are provided in the international healthcare marketplace through Visante Ltd with operations currently located in the United Kingdom and Canada. </p><ul><li>As a member of the senior leadership teams of both Visante Inc and Visante Ltd, responsibilities include expanding key strategic partnership relationships in the primary practice areas with a particular focus on expanding the current offering of Visante consulting services to the pharmaceutical and pharmacy technology marketplaces. </li></ul><p><strong>VALORE HEALTHCARE CONSULTING, LLC.</strong> – Yorba Linda, CA<br><strong>President</strong> ▪ 2015 to present</p><p>Valore Healthcare Consulting offers value based healthcare consulting services focused on improving the understanding of, access to and effective and safe operation of medication use systems within all pharmacy and patient care settings, in addition to providing expertise to the pharmaceutical and pharmacy technology marketplaces.</p><ul><li>Services provided include subject matter expert participation in market research surveys, interview and panel discussions; subject matter expert participation in pharmaceutical and pharmacy technology advisory boards, including facilitator and moderator roles; speaking engagements, lectures, educational program development and presentation for professional and educational organizations as well as pharmaceutical and pharmacy technology companies; and limited scope consulting engagements for medication use system evaluations for safety, efficiency, effectiveness, compliance, diversion and clinical outcomes.</li></ul><p><strong>KAISER PERMANENTE</strong> – Downey, CA<br><strong>Vice President, National Pharmacy Programs and Services</strong> ▪ 2010 to 2015</p><p>Recruited to develop the vision and strategy, and provide the influence required to consolidate eight Kaiser Permanente regions into a national pharmacy program with over 13,000 staff members, 378 outpatient, 38 hospital, and multiple mail-order, specialty and home care pharmacies, as well as infusion clinics and member call centers. In addition, provided inpatient, outpatient, and ambulatory clinical services for 10M members nationwide. Total operating costs exceeded $6B.</p><ul><li><strong>Team Building &amp; Leadership:</strong> Hired a core group of executives to revamp and revitalize inpatient and outpatient programs and ensure consistent operations, services, accessibility, staffing models, quality, and technologies across the U.S. Brought in executive leadership coach for skill building and change management. Collaborated with KP Hospital and Health Plan executives as well as Permanente Medical Group leaders.</li><li><strong>Automation &amp; Information Technology:</strong> Created analytical methodologies to identify the best technology solutions for enterprise-wide operations. Reenergized a faltering project to implement a large outpatient computer system—replacing legacy prescription processing and point-of-sale software—and ensuring full system integration in all regions. Piloted and rolled out EPIC’s Beacon oncology module, Alaris Medley smart infusion pumps, and Pyxis (Carefusion) System 4000 in all patient-care settings.</li><li><strong>Strategic &amp; Operational Planning &amp; Execution:</strong> Developed strategic, operational, and capital plans and oversaw all health plan functions to improve member experience, workflow, automation, cost savings, risk management, and clinical outcomes. Interacted extensively with national consultants and regulatory/auditing entities. Integrated the national pharmacy program into the enterprise shared-services strategy and plan. </li><li><strong>Executive Program Sponsor/Co-Sponsor:</strong> Led projects to enhance centralized pharmaceutical warehouse distribution, central fill/mail-order consolidation, Medicare PBM replacement, clinic-administered medications, and large-volume IV smart pump implementation. Expanded pharmacy quality, medication safety, and compliance programs and oversaw the creation of a new pharmacy controls improvement program.</li><li><strong>Executive Leadership:</strong> Served on the National KP Hospital Committee, KP Quality Council, KP Product Council, KP Business Continuity Management Governance Council, Clinical Library Committee and KP.org Health Strategy and Governance Group, National Pharmacy Compliance Committee, and annual Conference Planning Committee.</li><li><strong>Select Financial Outcomes:</strong> Delivered cost savings from national strategic purchases program and drug utilization initiatives exceeding $500M-$700M annually. Identified in excess of $100M in potential labor cost savings based on changes in staff mix, productivity and hours of operation for inpatient and outpatient pharmacies. </li><li><strong>Industry Awards &amp; Recognition:</strong> JD Power's #1 Mail Order Pharmacy Program (2009 through 2014), JD Power's Service Champions Award (2011), Medicare 5-Star Health Plan with Prescription Drug Benefit (2011 and 2012), Pharmacy Quality Alliance Medication Safety Excellence Awards (2011 through 2014).</li></ul><p><strong>THE CLEVELAND CLINIC FOUNDATION</strong> – Cleveland, OH<br><strong>Chief Pharmacy Officer</strong> ▪ 2003 to 2010<br><strong>Director of Pharmacy</strong> ▪ 1997 to 2003</p><p>Hired as Director of Pharmacy for the 1,000-bed main campus of the Cleveland Clinic, and promoted to lead all pharmacy operations and programs for the Cleveland Clinic Health System and Cleveland Clinic Florida. Built a world-class team of dedicated, loyal executives and led over 800 FTEs to implement contemporary medication use systems and clinical services</p><ul><li><strong>Major Turnaround Efforts:</strong> Provided leadership to transform the organization, secure funding for capital projects, and improve performance results. Retained 100% of direct reports during a period of substantial change and uncertainty. Championed a three-year culture change program. </li><li><strong>Automation &amp; Information Systems:</strong> Defined and implemented five-year strategic plan for total redesign of inpatient medication use system. Introduced central pharmacy automation systems such as vertical carousels, decentralized medication cabinets and other preparation, repackaging, and dispensing technologies. Led Cleveland Clinic to become the third health system in the U.S. to go live with EPIC including CPOE and eMAR. </li><li><strong>Facility Redesign:</strong> Redesigned and expanded inpatient, satellite, and outpatient pharmacy facilities to improve lean workflow processes and leverage technologies, which were recognized nationally and internationally as best-in-class. Also designed facilities, automation and workflows for new pharmacies at Cleveland Clinic Abu Dhabi. </li><li><strong>Clinical Pharmacy Practice Models:</strong> Developed an inpatient nursing-unit-based practice model resulting in national recognition for Cleveland Clinic. Significantly expanded the clinical pharmacy specialist program, drug information services, investigational drug services, quality, safety, research outcomes and ASHP-accredited residency programs.</li><li><strong>Personnel Management:</strong> Created a regional and national branding and recruitment program for pharmacists during workforce shortage as well as work-at-home program. Developed a career-ladder program for all staff pharmacists, clinical specialists, and pharmacy technicians. Defined non-pharmacist roles for key pharmacy leader positions. </li><li><strong>Health System Integration:</strong> Consolidated all foundational elements of the pharmacy program including supply chain, information &amp; automation systems, drug information services, formulary management, Pharmacy &amp; Therapeutics Committee functions, outpatient pharmacy operations, accreditation &amp; regulatory services. Implemented mandatory employee prescription refill program through new mail order pharmacy operations ($1.5M savings annually.)</li><li><strong>High-Profile Leadership:</strong> Served on the Cleveland Clinic Medical Operations Committee, JCAHO SWAT team and task forces on Prevention of Errors in Medicine, Alternative Medicines, and Pain Management. Chaired CCHS Directors of Pharmacy Committees for Cleveland Health Network (a regional IDN/GPO). Major initiatives included wholesaler contract ($6.3M savings over five years), two PBM RFP and selection processes for CHN member pharmacy benefit plan (90K+ lives) and outsourcing of TPNs and cardioplegia through unique partnership with B. Braun/CAPS.</li><li><strong>Select Financial Outcomes:</strong> Maintained total-cost-per-admit of &lt;2.8% average and drug-cost-per-admit of &lt;1.5%. Drove ambulatory prescription volume 95% and increased contribution margin &gt;97% in seven years. Improved total pharmacy departmental margins 73.5% in seven years. Captured $10M in cost savings and avoidance in one year ($6M above goal). Negotiated millions in contract savings.</li></ul><p><strong>UNIVERSITY OF TEXAS MEDICAL BRANCH</strong> – Galveston, TX<br><strong>Associate Director of Clinical Pharmacy Services</strong> ▪ 1994 to 1997</p><p>Planned and directed services for a 900-bed hospital and 107 clinics supported by five ambulatory pharmacies. Oversaw the outpatient pharmacy program, clinical pharmacy services, information systems, purchasing, inventory, billing, and process improvements. Led 170 employees. Served as Program Director for ASHP-accredited residency.</p><ul><li>Cli<strong>nical Pharmacy Services &amp; Practice Model Expansion:</strong> Recruited clinical pharmacist specialists to expand ambulatory care, oncology, nephrology, pediatrics, investigational drug services, and other practice areas. Developed home care pharmacy facility as well as IV infusion and pharmacist-based anticoagulation clinic programs. </li><li><strong>Contemporary Facilities Design &amp; Technology Systems:</strong> Led improvement and turnaround projects for medication use systems in inpatient and ambulatory pharmacies. Selected medication order and prescription-filling technology and created facility redesigns and workflows to support these high-volume systems. Coordinated outpatient pharmacy computer system RFP and conversion of inpatient pharmacy computer system. Developed software tools for general ledger postings, COGS and inventory tracking, employee record management, and outcomes monitoring. </li><li><strong>Pharmacy Purchasing &amp; Fiscal Management:</strong> Acquired Public Health Service (PHS) drug pricing to save $2M annually. Implemented government/industry-sponsored patient assistance programs. Secured $3M in cost avoidance and reimbursement on $22M drug budget. Managed online adjudication, patient co-payment systems, and managed care contracts for prescription benefit services in support of $8M ambulatory prescription cost reimbursement program.</li></ul><p><strong>TUCSON MEDICAL CENTER</strong> – Tucson, AZ ▪ 1982 to 1994</p><p><strong>Assistant Director of Pharmacy</strong> ▪ Pioneered and directed inpatient and ambulatory pharmacy services for 650-bed acute care community teaching hospital and affiliated facilities. Introduced mobile decentralized pharmacist services, inpatient medication computer system, automated Pyxis cabinets, syringe mini-infuser system, 24-hour TPN program, facility redesign, staff pharmacist drug utilization initiatives &amp; clinical pharmacy services as well as cost accounting and purchasing programs. </p><p><strong>PRODUCTIVE DATA MANAGEMENT</strong> – Los Angeles, CA ▪ 1992 to 1993</p><p><strong>Consultant Pharmacist</strong> │ Designed and developed Windows-based inpatient medical system software to replace legacy medication ordering, monitoring, and charting for all hospital clients.</p><p><strong>THE STRATFORD CENTER / HOPE CENTER / CENTER FOR BEHAVIORAL HEALTH</strong> – Tucson, AZ ▪ 1987 to 1994</p><p><strong>Consultant Pharmacist</strong> │ Designed and implemented computerized PC pharmacy software and created automated workflow processes for methadone treatment health care clinics. Provided weekly dispensing and inventory record-keeping services.</p><p><strong>MOUNT CARMEL MEDICAL CENTER</strong> – Columbus, OH ▪ 1979 to 1982</p><p><strong>Special Pharmacy Projects Coordinator</strong> │ Managed construction of 4,500-square-foot pharmacy facility, JCAH accreditation visit preparation, and risk-management review of the mobile decentralized program for this teaching hospital.</p><p><strong>Hospital Pharmacy Resident (ASHP Accredited)</strong> │ Implemented and evaluated mobile decentralized pharmacy services.</p>"
+          }
+        },
+        {
+          "id": "q-41",
+          "type": "faq-item",
+          "settings": {
+            "question": "Expert witness support experience",
+            "answer": "<p>View the detailed list here: <strong><a href=\"/\">Expert Witness</a></strong></p>"
+          }
+        },
+        {
+          "id": "q-42",
+          "type": "faq-item",
+          "settings": {
+            "question": "Professional recognition",
+            "answer": "<p>▪The Ohio State University Medical Center, Clifton J. Latiolais Award for Excellence in Health System Pharmacy (2008)<br>▪ Northeastern University School of Pharmacy, John W. Webb Visiting Professor Award for Excellence in Health-System Pharmacy Leadership (2005)<br>▪ The Ohio State University College of Pharmacy, Jack L. Beal Post – Baccalaureate Alumni Award (2005)<br>▪ American Society of Health System Pharmacists Foundation, Achievement in the Professional Practice of Pharmacy in Health Systems (2002)<br>▪ Institute for Safe Medical Practices, Cheers Award, Medical, Honorable Mention (2002)<br>▪ Abbott Laboratories, National Hospital Pharmacy Quality Award, Medical, 1st place (2000)<br>▪ American Society of Health System Pharmacists Fellow (1996)<br>▪ Arizona Society of Health System Pharmacists, Pharmacist of the Year (1990)</p>"
+          }
+        },
+        {
+          "id": "q-43",
+          "type": "faq-item",
+          "settings": {
+            "question": "Education",
+            "answer": "<p><strong>Ph.D. STUDENT IN MANAGEMENT AND POLICY SCIENCES, SCHOOL OF PUBLIC HEALTH</strong> ▪ UNIVERSITY OF TEXAS HEALTH SCIENCES CENTER – Houston, TX (not completed)</p><p><strong>M.S., HOSPITAL PHARMACY </strong> ▪ OHIO STATE UNIVERSITY – Columbus, OH</p><p><strong>B.S., PHARMACY</strong> ▪ ALBANY COLLEGE OF PHARMACY – Albany, NY</p><p><strong>SELECT LEADERSHIP DEVELOPMENT:</strong> Exploring Group Dynamics, Kenneth Sole &amp; Associates ▪ Kaiser Permanente/Wolf Creek Partners Advanced Leadership Program ▪ Boston University/ ASHP School of Management Executive Leadership Institute ▪ University of North Carolina / ASHP Executive Management Seminar (Accrue Level III Graduate)</p>"
+          }
+        },
+        {
+          "id": "q-44",
+          "type": "faq-item",
+          "settings": {
+            "question": "Academic appointments",
+            "answer": "<p><strong>DEAN’S ADVISORY COUNCILS</strong></p><p>CURRENT<br>• Albany College of Pharmacy &amp; Health Sciences<br>• Western University of Health Sciences, College of Pharmacy<br>PREVIOUS<br>• The Ohio State University, College of Pharmacy, Latiolais Leadership Program Executive Committee<br>• University of California San Francisco, School of Pharmacy<br>• University of the Pacific, Thomas J. Long School of Pharmacy<br>• Northeastern Ohio University Colleges of Medicine &amp; Pharmacy</p><p><strong>ASSOCIATE, ASSISTANT &amp; ADJUNCT PROFESSOR OR INSTRUCTOR ROLES</strong></p><p>PREVIOUS<strong><br>• </strong>The Ohio State University College of Pharmacy<br>• Northeastern Ohio University Colleges of Medicine and Pharmacy<br>• Midwestern University College of Pharmacy<br>• University of Texas at Austin College of Pharmacy<br>• University of Houston College of Pharmacy<br>• University of Arizona College of Pharmacy<br>• Mount Carmel School of Nursing</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-52",
+      "type": "faq",
+      "settings": {
+        "title": "Professional involvement",
+        "eyebrow": "",
+        "intro": "",
+        "layout": "stacked",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "q-45",
+          "type": "faq-item",
+          "settings": {
+            "question": "Presentations / speaking",
+            "answer": "<p><strong>“Considering a 503B Compounding Program? – It’s Harder Than You Think”</strong> Kvancz, DA, Blankenship, CL, Roche, K American Society of Health System Pharmacists Midyear Clinical Meeting, Las Vegas, NV Dec 4, 2016</p><p><strong>“Consideration for the Use of Biosimilars in the US Healthcare System”</strong> IDN Summit &amp; Reverse Expo, Phoenix, Az September 21, 2016</p><p><strong>“Impact of Healthcare Reform on Health System Pharmacy”</strong> (Closing Keynote Session) Kvancz, DA California Society of Health-System Pharmacists Seminar CSHP Oct 2011</p><p><strong>“Getting Noticed: Promoting Pharmacy’s Impact and Gaining Organizational Influence”</strong> Kvancz, DA, Thompson, R, Tipton, J. American Society of Health System Pharmacists Midyear Clinical Meeting Dec 7, 2010 Orlando, Fl</p><p><strong>“ Comparison of implementation of Open Architecture Clean Rooms at Two Large Academic Medical Centers”</strong> Yaniv, AW, et.al. ASHP Midyear Clinical Meeting, Orlando, Florida December 7 -11, 2008</p><p><strong>“Outsourcing of IV Admixtures”</strong> Kvancz, DA Institute for Safe Medication Practices Seminar, ASHP Midyear Clinical Meeting, Orlando, Florida December 8, 2008</p><p><strong>“Leadership Lessons Learned: Leading Through Change”</strong> Kvancz, DA Union University, Albany College of Pharmacy, Albany New York June 2, 2007</p><p><strong>“Implementation of a New Pharmacy and Therapeutics Committee Structure in a Large Academic Institution”</strong> Goldman MP, Leonard MC, Kvancz DA, Michota F American Society of Health System Pharmacists Mid-Year Clinical Meeting, Las Vegas, Nevada, December, 2007.</p><p><strong>“Leadership Lessons Learned: The PASS Principle”</strong> Kvancz, DA. Special Guest Lecturer, St. Jude’s Children’s Research Hospital, Memphis, TN March 9, 2007</p><p><strong>“Strategies for the High Performing Pharmacy: The Evolving Role of the Chief Pharmacy Officer (CPO) Position”</strong> Kvancz, DA. American Society of Health System Pharmacists Midyear Clinical Meeting, Anaheim, CA December 5, 2006</p><p><strong>“Administrative Perspectives on Pharmacist Managed Care Clinics”</strong> Kvancz, DA. Pre-symposia, University Pharmacotherapy Associates, American Society of Health System Pharmacists Midyear Clinical Meeting, Anaheim, CA December 3, 2006</p><p><strong>“Reality Based Financial Perspectives”</strong> Kvancz, DA. University Pharmacotherapy Associates Seminar Sanibel Island, FL, Oct 8, 2006, Oct 9, 2005</p><p><strong>“Operational Considerations for Growth Factor Management” </strong> Kvancz, DA. Meeting Seminar, University Pharmacotherapy Associates, American Society of Health System Pharmacists Summer Meeting, Orlando, FL June 26, 2006</p><p><strong>“Making it Happen: Developing a Pharmacy Based Outpatient Drug Coding and Reimbursement Program”</strong> Kvancz, DA. Web based audio program, ASHP Advantage Program Washington, DC May 15, 2006</p><p><strong>“Managing the Continuing Evolution of Pharmaceutical Reimbursement: Practical Strategies” </strong>Kvancz, DA. Meeting Symposia ASHP Advantage, American Society of Health System Pharmacists Summer Meeting Boston , MA June 11, 2005</p><p><strong>“Pharmacy Specific Business Plan Examples”</strong> Russo, PR, Kvancz, DA, Stemley, EC, Zadvorny, EB. American Society of Health System Pharmacists Summer Meeting, Boston, MA June 14, 2005</p><p><strong>“The Evolution of a Chief Pharmacy Officer (CPO) Position: Why, Where and How?”</strong> Kvancz, DA. Pre meeting symposia ASHP Advantage, American Society of Health System Pharmacists Annual Meeting, Boston, MA June 12, 2005</p><p><strong>“A Retrospective Drug Use Evaluation of Epoetin and Darbepoetin within the Cleveland Clinic Health System”</strong> Leonard, ML, et. al. American College of Clinical Pharmacy, Dallas, Texas, October 24-27, 2004</p><p><strong>“The Inclusion of a Phamacoeconomic Template and Safety Checklist For All Formulary Decisions”</strong> Goldman, MP, Leonard, ML, Kvancz, DA. International Congress of Clinical Pharmacy, Paris, France, April 28-30, 2004</p><p><strong>“Internal Pressures Within Hospital Pharmacy”</strong> Kvancz, D.A. A Leader’s Conference on Positioning Pharmacy for the New Millennium, Renaissance Esmeralda Resort, Palm Springs, California Oct 26-29, 2000</p><p><strong>“Results From a Clinical Staff Pharmacist Practice Model Pilot Program” </strong> Nesbit TW, Shermock KM, Goldman MP, et al. American College of Clinical Pharmacy Spring Practice and Research Forum, Monterey, California April 2 - 5, 2000</p><p><strong>“Development of a Pharmacoeconomic Model to Assess the Value of Pharmacist Interventions”</strong> Shermock KM, Nesbit TW, Goldman MP, et al. American College of Clinical Pharmacy Spring Practice and Research Forum, Monterey, California April 2 - 5, 2000</p><p><strong>“Cost Avoidance of Providing Intensive Management of Oral Anticoagulation Therapy”</strong> Shermock KM, Yanak F, Begany K, et al. American College of Clinical Pharmacy Spring Practice and Research Forum, Monterey, California April 2 - 5, 2000</p><p><strong>“Development of an Integrated Employee Database System”</strong> Kvancz, D.A. American Society of Health System Pharmacists Annual Meeting Minneapolis, Minnesota June 3, 1997</p><p>“Basic Clinical Skills for Staff Development”<strong> Lopez, J., Jensen, M.&amp; Kvancz,</strong> D.A., American Society of Health System Pharmacists Midyear Clinical Meeting Las Vegas, Nevada December 5, 1995</p><p><strong>“Assessment of Parenteral Products Waste Recycling and Crediting”</strong> Garnick, J., Summerfield, M., Arkinson, T., Kvancz, D.A., American Society of Health System Pharmacists Midyear Clinical Meeting Las Vegas, Nevada December 5, 1995</p><p><strong>“Pharmaceutical Care: The Role of the Pharmacy Technician”</strong> Kvancz, D.A., Arizona Society of Hospital Pharmacists Annual Meeting, Scottsdale, Arizona July 12-14, 1991</p><p><strong>“Development of a Peer Review Process for Non-Formulary Medication Order Interventions”</strong> Hasuike-Young, B., Kvancz, D.A. &amp; Messier, D.M. (Poster Session) American Society of Hospital Pharmacists Midyear Clinical Meeting Dallas, Texas December 6, 1988</p><p><strong>“Use of Co-Worker Assessments in Job Performance Evaluations”</strong> Buck, D.W., Kvancz, D.A. &amp; Messier, D.M. (Management Case Study) American Society of Hospital Pharmacists Midyear Clinical Meeting Dallas, Texas December 6, 1988</p><p><strong>“Clinical Pharmacy Services in Community Hospitals”</strong> Kvancz, D.A., Arizona Society of Hospital Pharmacists Annual Meeting Sedona, Arizona July 10-12, 1987</p><p><strong>“Ambulatory Pharmacy Services: Opportunities and Issues” </strong> Banner, E.G. &amp; Kvancz, D.A. University of Arizona Rural Health Office &amp; The Arizona Society of Hospital Pharmacists; November 9, 1987 Flagstaff, Arizona; July 27, 1987 Show Low, Arizona; &amp; April 5, 1987 Lake Havasu City, Arizona</p><p><strong>“Methodology for Development of Hospital Cost Accounting &amp; Workload Measurement Systems”</strong> Kvancz, D.A. &amp; Messier, D.M. (Management Case Study) American Society of Hospital Pharmacists Midyear Clinical Meeting, New Orleans, Louisiana, December 8 -12 1985</p><p><strong>“The Dilemma of Pharmacy Coordinated Home Health Care Services in a Large Community Teaching Hospital”</strong> Kvancz, D.A., Louie N., Messier, D.R., &amp; Barreuther, A., (Management Case Study) American Society of Hospital Pharmacists Annual Meeting, Boston, Massachusetts June 6, 1984</p><p><strong>“Design and Justification of Mobile Decentralized Pharmacy Services Based on Workload Simplification and Integrated Clinical Pharmacy Services”</strong> Cummins, B.A., Kvancz, D.A. &amp; Bennett, D.L., (Management Case Study) American Society of Hospital Pharmacists Annual Meeting, Detroit, Michigan, June 7, 1983</p>"
+          }
+        },
+        {
+          "id": "q-46",
+          "type": "faq-item",
+          "settings": {
+            "question": "Publications",
+            "answer": "<p><strong>“Predictive Analytics: A Case Study in Machine-Learning and Claims Database”</strong> Kvancz, DA, Sredzinski, MN, Tadlock, CG Am J Pharm Benefits Nov/Dec 2016:8 (6) 00-000</p><p><strong>“The Impact of Rare Diseases and Drug Therapy”</strong> Kvancz, DA, Am J Pharm Benefits July/Aug 2016:8(4) 128-132</p><p><strong>“An Indelible Mark”</strong> Kvancz, DA, Am J Health Syst Pharm June 1, 2009 66:1044-1047</p><p><strong>“A Distinctive Competency”</strong> Kvancz, DA, Am J Health Syst Pharm May 1, 2006 63:819-828</p><p><strong>“Facility Planning and Design”</strong> Barker, KN, Flynn, EA &amp; Kvancz, DA Handbook of Institutional Pharmacy Practice 4th edition American Society of Health-System Pharmacists 2006 Chapter 38 pgs 519-541</p><p><strong>“Implementation and Pharmacoeconomic Analysis of a Clinical Staff Pharmacist Practice Model”</strong> Nesbit. T.W., et al. American Journal of Health-System Pharmacy Vol 58:784-791 May 1, 2001</p><p><strong>“Implementation of Mobile Decentralized Pharmaceutical Services in a Community Teaching Hospital”</strong> Cummins, B.A., Kvancz, D.A., Bennett, D.L., &amp; Fontana, L.C., American Journal of Hospital Pharmacy Vol 44:318-324 February 1987</p>"
+          }
+        },
+        {
+          "id": "q-47",
+          "type": "faq-item",
+          "settings": {
+            "question": "Professional organization leadership positions",
+            "answer": "<p><strong>• 2000 - PRESENT</strong><br>Emily Jerry Foundation Board of Directors • American Society of Health System Pharmacists: Center for Health System Pharmacy Leadership Development Advisory Committee, Practice Management Section Chair, Administrative Affairs Council Vice Chair • Board of Pharmaceutical Specialties: Oncology Specialty Panel • Premier Inc: IV Task Force, Pharmacy Executive Committee Chair<br>• <strong>1990-1999</strong><br>Ohio Society of Health System Pharmacists: Organizational Affairs Division Chair • University Health System Consortium: Information Systems and Wholesaler Committees • Public Hospital Pharmacy Coalition: Strategic Planning Committee<br>• <strong>1980-1989<br></strong>Arizona Society of Hospital Pharmacists, President • Arizona State Board of Pharmacy, Hospital Pharmacy Rule &amp; Regulatory and Supportive Personnel Subcommittees</p>"
+          }
+        },
+        {
+          "id": "q-48",
+          "type": "faq-item",
+          "settings": {
+            "question": "Invitational conference participant",
+            "answer": "<p><strong>• 2010 - PRESENT<br></strong>Joint Commission on Pharmacy Practice Vision 2015 • Provider Status for Pharmacist: Creating a National Plan Pharmacy Practice Model Initiative<br>• <strong>2000-2009:</strong> The Safety of Intravenous Drug Delivery Systems for the 21st Century • Executive Session to Build a Shared Vision of Nursing and Pharmacy About Safe Medication Use in Hospitals • Measuring Medication Safety in Hospitals • A Leader’s Conference for Positioning Pharmacy for the New Millennium<br>• <strong>1980-1989<br></strong>Invitational Conference on Technical Personnel in Pharmacy • Western Region Conference on Clinical Pharmacy Practice</p>"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-54",
+      "type": "cta",
+      "settings": {
+        "title": "KNOWLEDGE. EXPERTISE. SOLUTIONS.",
+        "text": "<p>That’s Value. That’s Valore.</p>",
+        "layout": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b-53",
+          "type": "button",
+          "settings": {
+            "label": "CONTACT US",
+            "href": "/contact/",
+            "style": "solid"
+          }
+        }
+      ]
+    }
+  ]
+}

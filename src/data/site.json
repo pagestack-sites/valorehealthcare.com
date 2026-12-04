@@ -1,0 +1,50 @@
+{
+  "name": "Valore Healthcare Consulting",
+  "tagline": "Knowledge. Expertise. Solutions. That’s Value. That’s Valore.",
+  "announcement": "",
+  "nav": [
+    {
+      "label": "Expert Witness",
+      "href": "/"
+    },
+    {
+      "label": "Our Team",
+      "href": "/david-kvancz/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "ctaLabel": "(714) 321-5403",
+  "ctaHref": "tel:+17143215403",
+  "address": "5800 W. Arizona Pavilions Dr., #281, Cortaro, AZ 85652",
+  "phone": "(714) 321-5403",
+  "email": "",
+  "timeZone": "America/Phoenix",
+  "footerLinks": [
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/company/valore-healthcare-consulting-llc/about/"
+    },
+    {
+      "label": "David Kvancz on LinkedIn",
+      "href": "https://www.linkedin.com/in/davidkvancz/"
+    }
+  ],
+  "journalTitle": "Journal",
+  "journalIntro": "Projects, notes and news from the studio.",
+  "eventsTitle": "Events",
+  "eventsIntro": "Talks, open evenings and workshops. Everyone welcome.",
+  "turnstileSiteKey": "",
+  "commentsSite": "",
+  "commentsService": "https://comments.pagestack.dev",
+  "logo": {
+    "src": "/images/valore/logo.png",
+    "alt": "Valore Healthcare Consulting"
+  },
+  "logoInverse": {
+    "src": "/images/valore/logo-reverse.png",
+    "alt": "Valore Healthcare Consulting"
+  }
+}

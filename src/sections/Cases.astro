@@ -1,0 +1,75 @@
+---
+// A record of cases: totals with a breakdown under each, then a table (year, case, type and up to
+// four tick columns) that visitors can narrow by case type or search. Works without JavaScript:
+// the filter and search only appear once the script runs.
+import type { Node, EditCtx } from '@pirateandfox/pagestack/runtime';
+import { child, fieldAttrs, nodeAttrs } from '@pirateandfox/pagestack/runtime';
+import Sec from './Sec.astro';
+import SecHead from './SecHead.astro';
+interface Props { node: Node; edit?: EditCtx }
+const { node, edit } = Astro.props;
+const s = node.settings;
+const totals = (s.totals ?? []).filter((t: any) => t?.value || t?.label);
+const cols: string[] = (s.columns ?? []).slice(0, 4);
+const cases = node.blocks ?? [];
+const types = [...new Set(cases.map((c) => String(c.settings.type ?? '').trim()).filter(Boolean))].sort();
+---
+<Sec node={node} edit={edit} class="cases">
+  <SecHead s={s} edit={edit} />
+  {totals.length > 0 && (
+    <dl class="cases__totals">
+      {totals.map((t: any) => (
+        <div class="cases__total">
+          <dt>{t.label}</dt>
+          <dd class="display">{t.value}</dd>
+          {t.lines && <dd class="cases__lines">{String(t.lines).split('\n').filter((l) => l.trim()).map((l) => <span>{l}</span>)}</dd>}
+        </div>
+      ))}
+    </dl>
+  )}
+  <div class="cases__tools" data-cases-tools hidden>
+    <label>Case type <select data-cases-type><option value="">All</option>{types.map((t) => <option>{t}</option>)}</select></label>
+    <label>Search <input type="search" data-cases-search placeholder="Name, court, firm…" /></label>
+    <span class="cases__count muted" data-cases-count aria-live="polite"></span>
+  </div>
+  <div class="compare__scroll cases__scroll" tabindex="0" role="region" aria-label="Cases">
+    <table class="cases__table">
+      <thead><tr><th scope="col">Year</th><th scope="col">Case</th><th scope="col">Case type</th>{cols.map((c) => <th scope="col" class="cases__tick">{c}</th>)}</tr></thead>
+      <tbody>
+        {cases.map((it, r) => { const ie = child(edit, r); const v = it.settings; return (
+          <tr {...nodeAttrs(ie, it)} data-type={String(v.type ?? '').trim()}>
+            <td {...fieldAttrs(ie, 'year', 'text')}>{v.year}</td>
+            <td class="cases__case rich" {...fieldAttrs(ie, 'title', 'richtext')} set:html={v.title ?? ''} />
+            <td {...fieldAttrs(ie, 'type', 'text')}>{v.type}</td>
+            {cols.map((c, i) => <td class="cases__tick">{v[`t${i + 1}`] ? <span class="tick" aria-label={`${c}: yes`}>✓</span> : <span class="dash" aria-label={`${c}: no`}>—</span>}</td>)}
+          </tr>
+        ); })}
+      </tbody>
+    </table>
+  </div>
+  {s.notes && <div class="cases__notes rich muted" {...fieldAttrs(edit, 'notes', 'richtext')} set:html={s.notes} />}
+</Sec>
+<script>
+  for (const sec of document.querySelectorAll<HTMLElement>('.cases')) {
+    const tools = sec.querySelector<HTMLElement>('[data-cases-tools]');
+    const type = sec.querySelector<HTMLSelectElement>('[data-cases-type]');
+    const search = sec.querySelector<HTMLInputElement>('[data-cases-search]');
+    const count = sec.querySelector<HTMLElement>('[data-cases-count]');
+    const rows = [...sec.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    if (!tools || !type || !search || !count) continue;
+    tools.hidden = false;
+    const apply = () => {
+      const t = type.value, q = search.value.trim().toLowerCase();
+      let shown = 0;
+      for (const r of rows) {
+        const ok = (!t || r.dataset.type === t) && (!q || (r.textContent ?? '').toLowerCase().includes(q));
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown === rows.length ? `${rows.length} cases` : `${shown} of ${rows.length} cases`;
+    };
+    type.addEventListener('change', apply);
+    search.addEventListener('input', apply);
+    apply();
+  }
+</script>

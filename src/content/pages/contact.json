@@ -1,0 +1,107 @@
+{
+  "title": "Contact",
+  "description": "Get in touch with Valore Healthcare Consulting about expert witness services, or any other need or inquiry.",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s-55",
+      "type": "page-header",
+      "settings": {
+        "title": "Contact",
+        "eyebrow": "",
+        "intro": "",
+        "align": "center",
+        "background": "accent",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s-61",
+      "type": "form",
+      "settings": {
+        "title": "",
+        "eyebrow": "",
+        "intro": "<p>Ready to take that first step in finding out more about Valore Healthcare Consulting's Expert Witness Services?  Or do you have a specific need or inquiry that you would like some more information on?</p><p>We welcome the opportunity to discuss potential areas of collaboration and engagement to produce the results you need for your company.</p><p><strong>Give us call:</strong><br><a href=\"tel:+17143215403\">(714) 321-5403</a></p><p><a href=\"https://www.linkedin.com/company/valore-healthcare-consulting-llc/about/\">CONNECT ON LinkedIn</a></p><p>Valore Healthcare Consulting<br>7850 N. Silverbell Road<br>Suite 114-143<br>Tucson, AZ   85743</p>",
+        "formName": "Contact form",
+        "button": "Send my message",
+        "success": "<p>Thank you. Your message has been sent, and we will be in touch.</p>",
+        "notice": "",
+        "next": "/thanks/",
+        "layout": "side",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "f-56",
+          "type": "form-field",
+          "settings": {
+            "label": "First name",
+            "kind": "text",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "half"
+          }
+        },
+        {
+          "id": "f-57",
+          "type": "form-field",
+          "settings": {
+            "label": "Last name",
+            "kind": "text",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "half"
+          }
+        },
+        {
+          "id": "f-58",
+          "type": "form-field",
+          "settings": {
+            "label": "Email",
+            "kind": "email",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "full"
+          }
+        },
+        {
+          "id": "f-59",
+          "type": "form-field",
+          "settings": {
+            "label": "Phone",
+            "kind": "phone",
+            "required": false,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "full"
+          }
+        },
+        {
+          "id": "f-60",
+          "type": "form-field",
+          "settings": {
+            "label": "Message",
+            "kind": "textarea",
+            "required": true,
+            "options": [],
+            "placeholder": "",
+            "help": "",
+            "width": "full"
+          }
+        }
+      ]
+    }
+  ]
+}

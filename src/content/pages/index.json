@@ -1,0 +1,498 @@
+{
+  "title": "Expert Witness",
+  "description": "Expert witness services for experienced healthcare practitioners, specialists, and leaders in pharmacy and other healthcare disciplines include, expert witness legal case review, expert report preparation and expert witness testimony within all pharmacy operational and patient care settings.",
+  "layout": {
+    "announcement": false
+  },
+  "sections": [
+    {
+      "id": "s-24",
+      "type": "page-header",
+      "settings": {
+        "title": "Expert Witness",
+        "eyebrow": "",
+        "intro": "",
+        "align": "center",
+        "background": "accent",
+        "padding": "compact",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s-27",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b-25",
+          "type": "paragraph",
+          "settings": {
+            "text": "<ul><li>Early-stage guidance</li><li>Expert evaluation and reports</li><li>Well-crafted testimony</li><li>Plaintiff or defense lawsuits</li></ul>",
+            "size": "lede"
+          }
+        },
+        {
+          "id": "b-26",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Our principle, <a href=\"/david-kvancz/\">David Kvancz, MS, RPh, FASHP</a> and network of pharmacy industry leaders bring more than 35 years of real world experience.</p><p>The experts are actual pharmacy practitioners and accountable pharmacy executives who have <em>“been there, done that”</em> to provide context and perspectives on the issues being litigated.</p><p>We back up decades of experience and insights with comprehensive legal support from skilled preparation to skilled testimony.</p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-28",
+      "type": "image-text",
+      "settings": {
+        "title": "Our Focus",
+        "eyebrow": "",
+        "text": "<p>Valore's legal consultation and expert witness services focus on contemporary pharmacy operations/services and medication related litigation including,</p><ul><li>Regulatory &amp; Legislative Issues</li><li>Professional Practice Standards</li><li>Accreditation Standards</li><li>Medication Use System Design / Operation</li><li>Pharmacy Operations, Practice Models &amp; Clinical Services<br><em>(e.g., pharmacy automation, technology and informatics systems utilization)</em></li><li>Opioid Epidemic</li><li>Medication Errors</li><li>Patent Infringement / Trade Secrets</li></ul><p>Are you ready to start building your case? Let’s connect for a preliminary evaluation. <a href=\"/contact/\">Click Here</a> or call <a href=\"tel:+17143215403\">(714) 321-5403</a></p>",
+        "image": {
+          "src": "/images/valore/legal-medical.jpg",
+          "alt": "A gavel resting on a stethoscope"
+        },
+        "side": "left",
+        "ratio": "wide",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      }
+    },
+    {
+      "id": "s-29",
+      "type": "cases",
+      "settings": {
+        "title": "LITIGATION SUPPORT EXPERIENCE",
+        "eyebrow": "",
+        "intro": "",
+        "totals": [
+          {
+            "value": "23",
+            "label": "Cases",
+            "lines": "Opioid Litigation – 10\nMalpractice / Negligence / Personal Injury -  6\nFraud Waste & Abuse - 4\nBreach of Contract - 2\nPatent Infringement / Trade Secrets - 1"
+          },
+          {
+            "value": "23",
+            "label": "Jurisdictions",
+            "lines": "US District - 7\nState / County - 16"
+          },
+          {
+            "value": "56",
+            "label": "Activities",
+            "lines": "Case Review – 23\nExpert Report – 19\nDeposition (Live / Video) - 13\nCourt Appearance - 1"
+          }
+        ],
+        "columns": [
+          "Case Review",
+          "Expert Report",
+          "Deposition",
+          "Court Appearance"
+        ],
+        "notes": "<p>(a) As SVP, Visante, Inc.<br>(b) As Sole Proprietor, prior to formation of Valore Healthcare Consulting, LLC in 2015.</p>",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "c-1",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Premier Healthcare Alliance, LLP v FFF Enterprises, Inc.</strong><br>Case 3:24-cv-00092<br>United States District Court for the Western District of North Carolina<br>Charlotte Division</p>",
+            "year": "2024",
+            "type": "Breach of Contract / Rebate Payments",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-2",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Amerisource Bergen Drug Co, et al v ACE American Insurance Co, et al.</strong><br>Civil Action No. 17-C-36<br>Circuit Court<br>Boone County, West Virginia<br>Reed Smith, LLC, Washington, DC</p>",
+            "year": "2022",
+            "type": "Breach of Contract / Rebate Payments",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-3",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Roane County Commission et al v Mylan Pharmaceuticals et al.</strong><br>Civil Action No 19-C-96 to 19-C-108<br>Circuit Court<br>Marshall County, West Virginia<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2022",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-4",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>State of West Virginia Opioid Distributor Proceedings (MLP)</strong><br>Civil Action No 19-C-9000 and 21-C900 DISTRIBUTOR<br>Circuit Court<br>Kanawha County, West Virginia<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2022",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-5",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Henkel of America, Inc v. ReliaStar Life Ins. Co. and Express Scripts, Inc.</strong><br>No. 3:18-CV-00965-JAM-RMS<br>United States District Court for the District of Connecticut<br>Husch Blackwell, LLP, Kansas City, MO<br></p>",
+            "year": "2021",
+            "type": "Fraud, Waste, Abuse",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-6",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>County of Dallas v. Purdue Pharma, LP, et al.</strong><br>MDL Pretrial Cause NO. 2018-77098<br>116th Judicial District<br>Dallas County, Texas<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2021",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-7",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>County of Bexar v. Purdue Pharma L.P., et al.</strong><br>Case # 2018CI08729<br>224th Judicial District<br>Bexar County, TX<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2021",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-8",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>State of Rhode Island v. Purdue Pharma, LP, et al.</strong><br>Case Number: PC-2018-4555<br>Providence/Bristol County Superior Court<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2021",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-9",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Deana Dingey v. Marc Glassman, Inc. and Aultman Orville Dunlap Physicians</strong><br>Court of Common Pleas, Summit County, OH<br>Milligan Pusateri Co., LPA, Canton, OH<br></p>",
+            "year": "2021",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-10",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Anthem, Inc. v. Express Scripts, Inc.</strong><br>No. 16-CV-2048<br>United States District Court<br>Southern District of New York<br>Quinn Emanuel Urquhart & Sullivan, LLP, Washington DC<br></p>",
+            "year": "2020",
+            "type": "Fraud, Waste, Abuse",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-11",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>The People of the State of New York v. Purdue Pharm, L.P. et al.</strong><br>Supreme Court of the State of New York, County of Suffolk<br>Index No. 400016/2018<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2020",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-12",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>State of Washington v. McKesson Corporation, Cardinal Health Inc. and Amerisource Bergen Drug Corporation</strong><br>Case # 19-2-06975-9 SEA<br>King County Superior Court, Seattle, WA<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2020",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-13",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Cabell County Commission v. Amerisource Bergen Drug Corporation, et al.</strong><br>Civil Action No 3:17-cv-01665<br>Southern District of West Virginia, Charleston, West Virginia<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2020",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-14",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>State of Ohio v McKesson Corporation, et al.</strong><br>Court of Common Pleas, Madison County, OH<br>Case No. CVH20180055<br>Reed Smith, LLC, Washington, DC<br></p>",
+            "year": "2020",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-15",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Halllie P. Seanor, Administrator of the Estate of Betty Jean Taylor, Deceased v Advanced Pain Management Institute, LLC, et al.</strong><br>Court of Common Pleas, Stark County, Ohio<br>Case No. 2019 CV 01320<br>Milligan Pusateri Co., LPA, Canton, OH<br></p>",
+            "year": "2020",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": false,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-16",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>M.N. et al. v MultiCare Health System, Inc.</strong><br>Superior Court of Washington, Pierce County<br>18-2-08055-5<br>Keller Rohrback, LLP, Seattle, WA<br></p>",
+            "year": "2020",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": false,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-17",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>CZ Services Inc., d/b/a/ CareZone Pharmacy and CareZone Pharmacy LLC v. Express Scripts Holding Company and Express Scripts, Inc.</strong><br>United States District Court, Northern District of California, San Francisco Division<br>Case No. 3:18-CV-04217-JD<br>Quinn Emanuel Urquhart & Sullivan, LLP, Washington DC<br></p>",
+            "year": "2019",
+            "type": "Fraud, Waste, Abuse",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": true
+          }
+        },
+        {
+          "id": "c-18",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>The County of Cuyahoga, Ohio and State of Ohio Ex Rel., v Purdue Pharm, L.P. et al.</strong><br>United States District Court, Northern District of Ohio, Eastern Division<br>Case No. 17-md-2804<br>Reed Smith, LLC, Washington DC<br></p>",
+            "year": "2019",
+            "type": "Opioid Litigation",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-19",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Roche Diagnostics Corp. and Roche Diabetes Care, Inc. v. Binson’s Hospital Supplies, Inc et al. </strong>(a)<br>United States District Court, Southern District of Indiana, Indianapolis Division<br>Civil Action No. 1:17-cv-0949 TWP-DML<br>Kitch Attorneys & Counselors, Detroit, MI<br></p>",
+            "year": "2018",
+            "type": "Fraud, Waste, Abuse",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-20",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Tech Pharmacy Services, LLC v. Alixa Rx, LLC</strong><br>United States District Court, Eastern District of Texas<br>Case No. 4:15-cv-00766-ALM<br>Winston & Strawn, LLP Dallas, TX<br>Mintz Levin, PC San Francisco, CA<br></p>",
+            "year": "2017",
+            "type": "Patent Infringement & Trade Secrets",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-21",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Kristi K. Tyson et.al, Plaintiffs vs. The Kroger Company, et al. (including The Ohio State University Medical Center)</strong> (b)<br>Case No. 05CVC-09-9864<br>Kegler, Brown, Hill & Ritter, Co, L.P.A, Columbus, OH<br></p>",
+            "year": "2009",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": false,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-22",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Moore, Lillie (deceased) v Sinai-Grace Hospital, et al.</strong> (b)<br>(File No: 21001.231)<br>Tanoury, Corbet, Shaw, Nauts, Essad & Beutel, PLLC Detroit, MI<br></p>",
+            "year": "2008",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": false,
+            "t3": false,
+            "t4": false
+          }
+        },
+        {
+          "id": "c-23",
+          "type": "case",
+          "settings": {
+            "title": "<p><strong>Iris Matos, individually as Personal Representative for the Estate of Elvis Matos, on behalf of Juan Matos, Plaintiff vs. Shands Teaching Hospitals and Clinics, Inc. d/b/a Shands Hospital at the University of Florida and the University of Florida Board of Trustees, Defendants </strong>(b)<br>Estes, Ingram, Foels, & Gibbs, PA Orlando, FL<br></p>",
+            "year": "2007",
+            "type": "Negligence / Malpractice / Personal Injury",
+            "t1": true,
+            "t2": true,
+            "t3": true,
+            "t4": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-37",
+      "type": "content",
+      "settings": {
+        "width": "normal",
+        "align": "left",
+        "background": "default",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b-30",
+          "type": "heading",
+          "settings": {
+            "text": "Comprehensive Support for your legal matter",
+            "level": "h2"
+          }
+        },
+        {
+          "id": "b-31",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Valore offers more than exceptional industry experience and knowledge. We partner with our clients to provide guidance and information that is thoughtfully crafted as you build your case, and in the courtroom.</p>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b-32",
+          "type": "heading",
+          "settings": {
+            "text": "Skilled Preparation",
+            "level": "h3"
+          }
+        },
+        {
+          "id": "b-33",
+          "type": "paragraph",
+          "settings": {
+            "text": "<ul><li>We conduct a thorough evaluation and investigation of your case and evidence</li><li>Evidence is enhanced with a clear understanding of complex and nuanced information and valuable insights</li><li>Your legal matter is supported with defensible opinions supported by current legal standard, facts, and evidence of the case</li><li>You receive clear and defensible reports using relevant legal terms</li><li>We offer our services with a clear understanding of our independent role in the process and proceedings</li></ul>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b-34",
+          "type": "heading",
+          "settings": {
+            "text": "Thoughtful Testimony",
+            "level": "h3"
+          }
+        },
+        {
+          "id": "b-35",
+          "type": "paragraph",
+          "settings": {
+            "text": "<ul><li>We are knowledgeable expert witnesses offering measured, efficient, and effective testimony</li><li>Our testimony puts complex evidence and subtle nuances of the case into terms that are accessible and easy to process within the context of the legal matter</li><li>And offer insights into where the opposing side may not be using proper evidence or methodologies</li><li>During all proceedings we observe and follow applicable ethical standards</li></ul>",
+            "size": "normal"
+          }
+        },
+        {
+          "id": "b-36",
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Our first step is to conduct an exploratory interview to ensure we have a good fit. We provide top value with your investment for a successful outcome of your legal matter. <a href=\"/contact/\">Click here to schedule that first step.</a></p>",
+            "size": "normal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s-39",
+      "type": "cta",
+      "settings": {
+        "title": "KNOWLEDGE. EXPERTISE. SOLUTIONS.",
+        "text": "<p>That’s Value. That’s Valore.</p>",
+        "layout": "center",
+        "background": "muted",
+        "padding": "normal",
+        "anchor": ""
+      },
+      "blocks": [
+        {
+          "id": "b-38",
+          "type": "button",
+          "settings": {
+            "label": "LET'S TALK ABOUT YOUR CASE",
+            "href": "/contact/",
+            "style": "solid"
+          }
+        }
+      ]
+    }
+  ]
+}
