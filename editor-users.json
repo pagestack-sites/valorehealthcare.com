@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "u_f703547c64f2374c",
+      "name": "enc1:ZcLDiFyoc32mqhjykLuuuZJi9jcG7ymOUPHaxeUOLxYwqv5KrytARDyX",
+      "email": "enc1:79miNLy2N6Wh8PA-es2a7Lichlp__Pp7uIK0TEpi2W9iEeFrBDmwoRjtyynjJKuvdKc0",
+      "createdAt": "2026-12-05T01:00:09.368Z",
+      "credentials": [
+        {
+          "id": "FV3qFen7wyCVmZxZ9fw9Ar3p2ZVAQ3j1Ybmcwkb9SDAsSD42HU6sdHU",
+          "publicKey": "pQECAyYgASFYIBB2_GTNubDivDe7abAUihk1gtD6rS_IvuCBf7tscyQGIlgguBN8B-XbWZdniTq2vihW3RbdEjsiJa_t77q7qsHIYqY",
+          "counter": 0,
+          "transports": [
+            "internal",
+            "hybrid"
+          ],
+          "deviceType": "multiDevice",
+          "backedUp": true,
+          "createdAt": "2026-12-05T01:00:09.089Z",
+          "inviteId": "XGTeiTCSvinuENVU",
+          "label": "enc1:jlRDG1Zm1gN_3by9X09MYyprmNWEokAoOWRxUSrkq24ym_ENy_bwr9-hRdM"
+        }
+      ]
+    }
+  ],
+  "usedInvites": [
+    "XGTeiTCSvinuENVU"
+  ]
+}
