@@ -22,20 +22,33 @@
           "label": "enc1:jlRDG1Zm1gN_3by9X09MYyprmNWEokAoOWRxUSrkq24ym_ENy_bwr9-hRdM"
         }
       ]
+    },
+    {
+      "id": "u_818b9addf67db1eb",
+      "name": "enc1:MG6zceq5sYKeCm7oZPoMMRcScg0gsdPcCXKPUVKmUF2QN9GTkIwNPQ",
+      "email": "enc1:MLfq7VIs2i2drDbIp3yP-4H9Dk2GzYBU4rHT3kebgtjjzEX2Y-kn20QIXEVsdd1auTqivRBp80mb--A",
+      "createdAt": "2026-12-05T17:39:10.740Z",
+      "role": "admin",
+      "credentials": [
+        {
+          "id": "cGOOw5U3nlCA_DIqzG9zh_eGIePWe70yWn_25B7HhQ-fL1ONTt3eNHAIOXJpn1Ao",
+          "publicKey": "pQECAyYgASFYIJefZ6eVObiXXXne_ddwAxyBbBIHmNAjFOg0-ZvMJADvIlggEyHADFKtYvDcg0iOpV_77QlsIZmiLr47rckhBaKlWI8",
+          "counter": 0,
+          "transports": [
+            "internal",
+            "hybrid"
+          ],
+          "deviceType": "multiDevice",
+          "backedUp": true,
+          "createdAt": "2026-12-05T17:39:10.467Z",
+          "inviteId": "0_I9k_cxWc8KV3q0",
+          "label": "enc1:8IliOl0sqZt3G6DxdKQq6pIMBWQMeStDHQu-a_GFFyIkn1HMFzSJTg"
+        }
+      ]
     }
   ],
   "usedInvites": [
-    "XGTeiTCSvinuENVU"
-  ],
-  "invites": [
-    {
-      "id": "0_I9k_cxWc8KV3q0",
-      "name": "enc1:MG6zceq5sYKeCm7oZPoMMRcScg0gsdPcCXKPUVKmUF2QN9GTkIwNPQ",
-      "email": "enc1:MLfq7VIs2i2drDbIp3yP-4H9Dk2GzYBU4rHT3kebgtjjzEX2Y-kn20QIXEVsdd1auTqivRBp80mb--A",
-      "role": "admin",
-      "createdAt": "2026-12-05T01:01:07.587Z",
-      "expiresAt": "2026-12-08T01:01:07.587Z",
-      "by": "enc1:ZcLDiFyoc32mqhjykLuuuZJi9jcG7ymOUPHaxeUOLxYwqv5KrytARDyX"
-    }
+    "XGTeiTCSvinuENVU",
+    "0_I9k_cxWc8KV3q0"
   ]
 }
