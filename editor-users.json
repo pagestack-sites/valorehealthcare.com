@@ -26,5 +26,16 @@
   ],
   "usedInvites": [
     "XGTeiTCSvinuENVU"
+  ],
+  "invites": [
+    {
+      "id": "0_I9k_cxWc8KV3q0",
+      "name": "enc1:MG6zceq5sYKeCm7oZPoMMRcScg0gsdPcCXKPUVKmUF2QN9GTkIwNPQ",
+      "email": "enc1:MLfq7VIs2i2drDbIp3yP-4H9Dk2GzYBU4rHT3kebgtjjzEX2Y-kn20QIXEVsdd1auTqivRBp80mb--A",
+      "role": "admin",
+      "createdAt": "2026-12-05T01:01:07.587Z",
+      "expiresAt": "2026-12-08T01:01:07.587Z",
+      "by": "enc1:ZcLDiFyoc32mqhjykLuuuZJi9jcG7ymOUPHaxeUOLxYwqv5KrytARDyX"
+    }
   ]
 }
